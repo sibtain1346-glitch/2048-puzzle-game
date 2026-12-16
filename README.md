@@ -2,9 +2,11 @@
 
 # ✨ Number Merge
 
-### A fresh, neon-lit take on the classic 2048 puzzle.
+### A neon-styled 2048 puzzle game: slide, merge, and aim for 2048.
 
-Slide, merge, and plan your way to the 2048 tile. Easy to pick up, endlessly satisfying to master.
+Combine matching tiles, keep your best score, and use Undo when you want to rethink a move.
+
+<img src="assets/number-merge-screenshot.jpg" alt="Number Merge gameplay showing a 4 by 4 board with two 2 tiles" width="520">
 
 **[▶ Play now](2048-puzzle-game.html)**
 
